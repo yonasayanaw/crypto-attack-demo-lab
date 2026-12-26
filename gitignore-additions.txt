@@ -1,0 +1,5 @@
+# Add these lines to the .gitignore GitHub already created for you
+# (it already has the standard Python entries; these are specific to this project)
+
+lab.db
+*.db

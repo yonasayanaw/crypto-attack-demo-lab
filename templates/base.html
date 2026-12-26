@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title> Cryptographic Attack Lab</title> 
+<style>
+body{font:18px/1.5 system-ui,sans-serif;max-width:900px;margin:0 auto;padding:16px;color:#132431}
+nav a{margin-right:16px}
+form{display:grid;gap:12px;max-width:420px}
+input,select,button{font:inherit;padding:8px}
+button{cursor:pointer}
+.msg{background:#fff3cd;padding:8px 12px;border-radius:6px}
+.warn{background:#fde2e2;padding:8px 12px;border-radius:6px}
+table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #c5d0d7;padding:6px;text-align:left;vertical-align:top}
+td.h{font-family:ui-monospace,monospace;font-size:14px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<h1>Hashing Lab</h1>
+<p class="warn">Classroom demo only. Use made-up passwords, never try real ones.</p>
+<nav><a href="{{ url_for('signup') }}">Sign up</a><a href="{{ url_for('login') }}">Log in</a><a href="{{ url_for('users') }}">Database table</a></nav>
+{% for m in get_flashed_messages() %}<p class="msg" role="status">{{ m }}</p>{% endfor %}
+{% block body %}{% endblock %}
+</body>
+</html>

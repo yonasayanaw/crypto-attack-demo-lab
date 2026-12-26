@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block body %}
+<h2>Table: users</h2>
+<p>This is what an attacker sees after stealing the database. There is no plaintext password column.</p>
+<table>
+<tr><th>id</th><th>username</th><th>algorithm</th><th>salt</th><th>password_hash</th></tr>
+{% for r in rows %}
+<tr><td>{{ r.id }}</td><td>{{ r.username }}</td><td>{{ r.algorithm }}</td><td class="h">{{ r.salt }}</td><td class="h">{{ r.password_hash }}</td></tr>
+{% else %}<tr><td colspan="5">No users yet. Sign up first.</td></tr>
+{% endfor %}
+</table>
+{% endblock %}
